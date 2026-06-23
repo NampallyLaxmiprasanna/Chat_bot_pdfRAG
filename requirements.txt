@@ -1,0 +1,16 @@
+streamlit
+langchain
+langchain-community
+langchain-google-genai
+langchain-qdrant
+langchain-text-splitters
+langchain-ollama
+qdrant-client
+pypdf
+python-dotenv
+# Frontend    : Streamlit
+# LLM         : llama3 (Ollama)
+# Embeddings  : nomic-embed-text (Ollama)
+# Vector DB   : Qdrant
+# PDF Loader  : PyPDFLoader
+# Framework   : LangChain
